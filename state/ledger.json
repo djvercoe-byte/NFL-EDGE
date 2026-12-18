@@ -253,8 +253,10 @@
    "cost": 0.0545,
    "p": 0.0794,
    "stake": 1.0,
-   "result": null,
-   "voters": {}
+   "result": "loss",
+   "voters": {},
+   "pnl": -1.0,
+   "voters_scored": true
   },
   {
    "key": "asc-nfl-kc-atl-2026-11-15-neg-20pt5|long",
@@ -270,8 +272,10 @@
    "cost": 0.087,
    "p": 0.1141,
    "stake": 1.0,
-   "result": null,
-   "voters": {}
+   "result": "win",
+   "voters": {},
+   "pnl": 10.49,
+   "voters_scored": true
   },
   {
    "key": "asc-nfl-buf-nyj-2026-11-15-neg-27pt5|long",
@@ -287,8 +291,10 @@
    "cost": 0.0762,
    "p": 0.0979,
    "stake": 1.0,
-   "result": null,
-   "voters": {}
+   "result": "loss",
+   "voters": {},
+   "pnl": -1.0,
+   "voters_scored": true
   },
   {
    "key": "asc-nfl-sf-dal-2026-11-15-neg-17pt5|long",
@@ -304,8 +310,10 @@
    "cost": 0.1461,
    "p": 0.1695,
    "stake": 1.0,
-   "result": null,
-   "voters": {}
+   "result": "loss",
+   "voters": {},
+   "pnl": -1.0,
+   "voters_scored": true
   },
   {
    "key": "PARLAY|asc-nfl-buf-nyj-2026-11-15-neg-27pt5|long+asc-nfl-kc-atl-2026-11-15-neg-20pt5|long+asc-nfl-lac-bal-2026-11-16-neg-13pt5|long",
@@ -333,7 +341,8 @@
    "cost": 0.00036,
    "p": 0.00089,
    "stake": 1.0,
-   "result": null
+   "result": "loss",
+   "pnl": -1.0
   },
   {
    "key": "PARLAY|asc-nfl-kc-atl-2026-11-15-neg-20pt5|long+asc-nfl-lac-bal-2026-11-16-neg-13pt5|long+asc-nfl-sf-dal-2026-11-15-neg-17pt5|long",
@@ -361,7 +370,8 @@
    "cost": 0.00069,
    "p": 0.00153,
    "stake": 1.0,
-   "result": null
+   "result": "loss",
+   "pnl": -1.0
   },
   {
    "key": "PARLAY|asc-nfl-buf-nyj-2026-11-15-neg-27pt5|long+asc-nfl-sf-dal-2026-11-15-neg-17pt5|long",
@@ -383,6 +393,131 @@
    "kickoff": "2026-11-15T21:25:00+00:00",
    "cost": 0.01113,
    "p": 0.01659,
+   "stake": 1.0,
+   "result": "loss",
+   "pnl": -1.0
+  },
+  {
+   "key": "asc-nfl-mia-gb-2026-12-20-neg-1pt5|long",
+   "kind": "single",
+   "run": "2026-12-17-thu",
+   "label": "MIA -1.5",
+   "game": "MIA @ GB",
+   "game_slug": "nfl-mia-gb-2026-12-20",
+   "slug": "asc-nfl-mia-gb-2026-12-20-neg-1pt5",
+   "side": "long",
+   "type": "SPREAD",
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "cost": 0.1153,
+   "p": 0.1726,
+   "stake": 1.6,
+   "result": null,
+   "voters": {}
+  },
+  {
+   "key": "asc-nfl-sea-phi-2026-12-19-pos-2pt5|short",
+   "kind": "single",
+   "run": "2026-12-17-thu",
+   "label": "PHI -2.5",
+   "game": "SEA @ PHI",
+   "game_slug": "nfl-sea-phi-2026-12-19",
+   "slug": "asc-nfl-sea-phi-2026-12-19-pos-2pt5",
+   "side": "short",
+   "type": "SPREAD",
+   "kickoff": "2026-12-19T22:00:00+00:00",
+   "cost": 0.1316,
+   "p": 0.1652,
+   "stake": 1.0,
+   "result": null,
+   "voters": {}
+  },
+  {
+   "key": "astatc-nfl-sea-phi-2026-12-19-ryd-tanbig-gte15|long",
+   "kind": "single",
+   "run": "2026-12-17-thu",
+   "label": "Tank Bigsby 15+ rushing yards",
+   "game": "SEA @ PHI",
+   "game_slug": "nfl-sea-phi-2026-12-19",
+   "slug": "astatc-nfl-sea-phi-2026-12-19-ryd-tanbig-gte15",
+   "side": "long",
+   "type": "PROP",
+   "kickoff": "2026-12-19T22:00:00+00:00",
+   "cost": 0.3543,
+   "p": 0.452,
+   "stake": 2.97,
+   "result": null,
+   "voters": {}
+  },
+  {
+   "key": "asc-nfl-no-tb-2026-12-20-pos-23pt5|short",
+   "kind": "single",
+   "run": "2026-12-17-thu",
+   "label": "TB -23.5",
+   "game": "NO @ TB",
+   "game_slug": "nfl-no-tb-2026-12-20",
+   "slug": "asc-nfl-no-tb-2026-12-20-pos-23pt5",
+   "side": "short",
+   "type": "SPREAD",
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "cost": 0.1099,
+   "p": 0.126,
+   "stake": 1.0,
+   "result": null,
+   "voters": {}
+  },
+  {
+   "key": "PARLAY|asc-nfl-mia-gb-2026-12-20-neg-1pt5|long+asc-nfl-no-tb-2026-12-20-pos-23pt5|short+astatc-nfl-sea-phi-2026-12-19-ryd-tanbig-gte15|long",
+   "kind": "parlay",
+   "run": "2026-12-17-thu",
+   "label": "MIA -1.5 + Tank Bigsby 15+ rushing yards + TB -23.5",
+   "legs": [
+    {
+     "game_slug": "nfl-mia-gb-2026-12-20",
+     "slug": "asc-nfl-mia-gb-2026-12-20-neg-1pt5",
+     "side": "long"
+    },
+    {
+     "game_slug": "nfl-sea-phi-2026-12-19",
+     "slug": "astatc-nfl-sea-phi-2026-12-19-ryd-tanbig-gte15",
+     "side": "long"
+    },
+    {
+     "game_slug": "nfl-no-tb-2026-12-20",
+     "slug": "asc-nfl-no-tb-2026-12-20-pos-23pt5",
+     "side": "short"
+    }
+   ],
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "cost": 0.00449,
+   "p": 0.00983,
+   "stake": 1.0,
+   "result": null
+  },
+  {
+   "key": "PARLAY|asc-nfl-mia-gb-2026-12-20-neg-1pt5|long+asc-nfl-no-tb-2026-12-20-pos-23pt5|short+asc-nfl-sea-phi-2026-12-19-pos-2pt5|short",
+   "kind": "parlay",
+   "run": "2026-12-17-thu",
+   "label": "MIA -1.5 + PHI -2.5 + TB -23.5",
+   "legs": [
+    {
+     "game_slug": "nfl-mia-gb-2026-12-20",
+     "slug": "asc-nfl-mia-gb-2026-12-20-neg-1pt5",
+     "side": "long"
+    },
+    {
+     "game_slug": "nfl-sea-phi-2026-12-19",
+     "slug": "asc-nfl-sea-phi-2026-12-19-pos-2pt5",
+     "side": "short"
+    },
+    {
+     "game_slug": "nfl-no-tb-2026-12-20",
+     "slug": "asc-nfl-no-tb-2026-12-20-pos-23pt5",
+     "side": "short"
+    }
+   ],
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "cost": 0.00167,
+   "p": 0.00359,
    "stake": 1.0,
    "result": null
   }
